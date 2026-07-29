@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClientDemo/ClientDemo.csproj" />
+  <Project Path="DemoCommon/DemoCommon.csproj" />
+  <Project Path="EdgeNodeDemo/EdgeNodeDemo.csproj" />
+  <Project Path="UsbIpShared/UsbIpShared.csproj" />
+</Solution>
